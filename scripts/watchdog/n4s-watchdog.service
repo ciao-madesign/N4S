@@ -1,0 +1,14 @@
+# Copy to /etc/systemd/system/, adjust the ports, then: systemctl enable --now n4s-watchdog
+[Unit]
+Description=N4S Box watchdog (fail-open)
+After=network.target
+
+[Service]
+ExecStart=/usr/local/bin/n4s-watchdog.sh --wan eth0 --lan eth1
+Restart=always
+RestartSec=1
+# never let the watchdog itself starve
+Nice=-5
+
+[Install]
+WantedBy=multi-user.target
