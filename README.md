@@ -49,8 +49,10 @@ N4S Box pins a version of these shared parts. A change goes to Klin first, then 
 6. Opening the traffic (optional, per device), after its ADR.
 
 ## To decide here
-- Licence (Klin uses MIT for original code and CC BY 4.0 for documentation).
 - How notifications reach the phone without outside services.
 - Default when the user does not answer in protection mode.
 - Tracker and company lists, with their licences.
 - Board model, measured speed and temperature.
+
+## Licence
+MIT, see [`LICENSE`](LICENSE), like the original code of Klin. Documentation: CC BY 4.0, as in Klin (to state in each documentation file when added).
