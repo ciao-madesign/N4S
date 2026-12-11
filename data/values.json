@@ -1,0 +1,571 @@
+{
+  "version": 1,
+  "updated": "2026-12-11",
+  "notes": "Step 0 of N4S (P45). Format follows Greenweb's coefficients.json: min/mid/max, source, reliability, status. status: sourced = checked against the primary source; to_verify = read only through a search summary or a secondary page, primary source NOT opened; assumption = declared assumption. NOTHING IN THIS FILE IS STATUS sourced YET: on 11 Dec 2026 the primary sources could not be reached from the research environment. The three measures are never added together. No amount is a price the user can obtain.",
+  "measures": {
+    "collector_value": {
+      "question": "How much does a company earn per user from data-driven advertising?",
+      "wording": "Worth to whoever collects it, never what you could earn."
+    },
+    "market_price": {
+      "question": "How much do data brokers charge for a record of this kind?",
+      "wording": "Price of a record in a broker's catalogue; combined with millions of others, not alone."
+    },
+    "asking_price": {
+      "question": "How much would people want to be paid to give it away?",
+      "wording": "Stated in surveys; very sensitive to how the question is asked."
+    }
+  },
+  "sources": {
+    "meta_q4_2025": {
+      "title": "Meta Platforms, Earnings Presentation Q2 2026, slide 'Family Average Revenue per Person (ARPP)' (copy supplied by the project owner)",
+      "url": "https://s21.q4cdn.com/399680738/files/doc_financials/2026/q2/Earnings-Presentation-Q2-2026.pdf",
+      "year": 2026,
+      "checked": "read on 11 Dec 2026: worldwide ARPP chart for Q2 2024 to Q2 2026 (Q3'25 14.46, Q4'25 16.56, Q1'26 15.66, Q2'26 16.86 USD); the slide is worldwide only, no Europe ARPP in this deck (Europe appears only for ad impressions and price per ad growth)"
+    },
+    "duke_brokers_2023": {
+      "title": "Sherman et al., Data Brokers and the Sale of Data on U.S. Military Personnel, Duke Sanford Cyber Policy Program",
+      "url": "https://techpolicy.sanford.duke.edu/wp-content/uploads/2023/11/Sherman-et-al-2023-Data-Brokers-and-the-Sale-of-Data-on-US-Military-Personnel.pdf",
+      "year": 2023,
+      "checked": "read in full (8-page PDF) on 11 Dec 2026: purchases of 0.12 to 0.32 USD per servicemember record (4,951 to 15,000 records per order); quotes of 0.05 to 0.31; per-variable add-ons of 5 to 15 USD per thousand records from one broker"
+    },
+    "winegar_sunstein_2019": {
+      "title": "Winegar & Sunstein, How Much Is Data Privacy Worth? A Preliminary Investigation, Journal of Consumer Policy 42, 425-440",
+      "url": "https://doi.org/10.1007/s10603-019-09419-y",
+      "year": 2019,
+      "checked": "read on 11 Dec 2026: the abstract and Tables 1 and 2 (text supplied by the project owner from the publisher page): survey of 2,416 Americans; median willingness to accept (WTA) 80 USD, median willingness to pay (WTP) 5 USD per month; WTA medians by data type in Table 2 (answers capped at 25,000 USD). The period of the WTA amount is not stated in the abstract or tables"
+    },
+    "acquisti_2013": {
+      "title": "Acquisti, John & Loewenstein, What Is Privacy Worth?, Journal of Legal Studies 42(2), 249-274",
+      "url": "https://doi.org/10.1086/671754",
+      "year": 2013,
+      "checked": "citation and qualitative finding only, through a search summary; numbers not read"
+    },
+    "oecd_2013": {
+      "title": "OECD, Exploring the Economics of Personal Data: A Survey of Methodologies for Measuring Monetary Value, Digital Economy Papers No. 220",
+      "url": "https://doi.org/10.1787/5k486qtxldmq-en",
+      "year": 2013,
+      "checked": "read in full (supplied PDF) on 11 Dec 2026: US broker price list per kind of data (Figure 7, from Aristotle, LexisNexis, DocuSearch, Experian, Merlin Data, Pallorium), annual revenue per record or user of Experian and Facebook (Figure 6, 2011). Paper is from 2013 and uses 2011-2012 data: old"
+    },
+    "cnil_2025": {
+      "title": "CNIL, Monetisation of personal data: how much is our data worth? (survey of 2,082 French residents)",
+      "url": "https://www.cnil.fr/en/monetisation-personal-data-how-much-our-data-worth",
+      "year": 2024,
+      "checked": "page read on 11 Dec 2026: online survey 18-23 Dec 2024, 2,082 French residents aged 15+; 65% willing to sell; most common valuation 10 to 30 EUR per month (28%); 6% below 1 EUR, 14% above 200 EUR; CNIL's supply-and-demand reading gives about 40 EUR per month per service and says the acceptance price is likely lower in practice"
+    },
+    "noyb_consent_or_pay_2025": {
+      "title": "Naderer, Genuine Choices in Pay or Okay (report commissioned by noyb, 2025)",
+      "url": "https://noyb.eu/sites/default/files/2025-12/noyb_Consent_or%20Pay_Study_User_Choice.pdf",
+      "year": 2025,
+      "checked": "read on 11 Dec 2026 (PDF): online experiment, 510 participants aged 16 to 65 from Austria; asked what a monthly ad-free subscription should cost; 60.7% of 507 valid answers say any amount is inappropriate; average 2.35 EUR in the executive summary, 2.53 EUR (SD 6.95) in the results chapter; lower when shown that sites earn 0.24 EUR per user per month from ads; authors warn no real cost or tracking was involved"
+    },
+    "prince_2020": {
+      "title": "Prince, How Much is Privacy Worth Around the World and Across Platforms? (PrivacyCon 2020, working paper March 2020)",
+      "url": "https://www.ftc.gov/system/files/documents/public_events/1548288/privacycon-2020-jeffrey_prince.pdf",
+      "year": 2020,
+      "checked": "read in full (43-page PDF supplied by the project owner) on 11 Dec 2026: discrete-choice surveys on a ResearchNow panel in six countries (US, Mexico, Brazil, Colombia, Argentina, Germany), 325 completed surveys requested per country, platform and wording (15,600 in total), weighted by age and sex; amounts are what a platform would have to pay per month, in USD at purchasing power parity (Table 3)"
+    },
+    "edpb_brokers_2026": {
+      "title": "Ruben d'Hauwers, Data Brokers Market Study (EDPB Support Pool of Experts; author's view, not the EDPB's position)",
+      "url": "https://www.edpb.europa.eu/system/files/2026-04/spe_databorkersmarketstudy_en.pdf",
+      "year": 2026,
+      "checked": "read on 11 Dec 2026 (version 2, April 2026): maps data brokers in Belgium and gives a typology; no per-record or per-person prices (pricing is 'custom' or 'not disclosed'); only company turnover for a few firms. Useful for who the collectors are, not for what data is worth"
+    },
+    "ecb_fx_2025": {
+      "title": "ECB euro foreign exchange reference rates, daily file (eurofxref-hist.csv)",
+      "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
+      "year": 2026,
+      "checked": "file downloaded and read on 11 Dec 2026: 255 daily USD rates in 2025, mean 1.13 USD per EUR; latest in file 1.0855 on 10 Dec 2026"
+    },
+    "beuc_2026": {
+      "title": "BEUC / Assembly Research, Privacy that powers the European data economy, and annex 'The economic costs of weakening privacy and data protection' (2026)",
+      "url": "https://www.beuc.eu/sites/default/files/publications/BEUC-2026-085_Privacy_That_Powers_Europe_Data_Economy.pdf",
+      "year": 2026,
+      "checked": "summary and annex read on 11 Dec 2026: EU secondary data market 40.5 bn EUR a year; 107.57 EUR per European citizen a year, modelled from the market size (Incogni 2026) divided by the population aged 15+, averaged with a mock-profile price from academic literature; commissioned by a consumer organisation"
+    }
+  },
+  "profiles": {
+    "eu": {
+      "label": "Unione Europea",
+      "currency": "EUR",
+      "default": true
+    },
+    "it": {
+      "label": "Italia",
+      "currency": "EUR",
+      "default": true
+    }
+  },
+  "fx": {
+    "usd_to_eur": {
+      "value": 0.885,
+      "status": "sourced",
+      "note": "1 USD = 0.885 EUR, from the ECB 2025 mean of 1.13 USD per EUR (255 daily reference rates). Use the annual mean for figures of 2025 or earlier; the rate on 10 Dec 2026 was 1.0855 USD per EUR. USD values stay shown in USD next to the euro conversion.",
+      "source": "ecb_fx_2025"
+    }
+  },
+  "kinds": {
+    "name": {
+      "order": 1,
+      "group": "personal"
+    },
+    "address": {
+      "order": 1,
+      "group": "personal"
+    },
+    "location": {
+      "order": 1,
+      "group": "personal"
+    },
+    "age_or_birthdate": {
+      "order": 1,
+      "group": "personal"
+    },
+    "sex_or_gender": {
+      "order": 1,
+      "group": "personal"
+    },
+    "origin": {
+      "order": 1,
+      "group": "personal"
+    },
+    "special_categories": {
+      "order": 1,
+      "group": "personal",
+      "note": "health, religion, political opinion, ethnic origin, sexual orientation (GDPR art. 9), only when a form asks"
+    },
+    "email": {
+      "order": 1,
+      "group": "personal"
+    },
+    "phone": {
+      "order": 1,
+      "group": "personal"
+    },
+    "preferences_interests": {
+      "order": 2,
+      "group": "profile"
+    },
+    "linked_profiles": {
+      "order": 2,
+      "group": "profile"
+    },
+    "identifiers": {
+      "order": 3,
+      "group": "other"
+    }
+  },
+  "values": [
+    {
+      "id": "collector_value.platform_arpp_q4_2025",
+      "measure": "collector_value",
+      "applies_to": "all data one platform family holds about one person, advertising revenue only (one quarter)",
+      "kinds": [],
+      "unit": "USD per person per quarter (Q4 2025, the seasonally highest quarter; not an annual figure)",
+      "region": "worldwide",
+      "value": {
+        "min": null,
+        "mid": 16.56,
+        "max": null
+      },
+      "sources": [
+        "meta_q4_2025"
+      ],
+      "reliability": "medium",
+      "status": "sourced",
+      "method": "Meta's own Family ARPP for Q4 2025: advertising revenue divided by the average of daily active people at the start and end of the quarter. Worldwide, one company, one quarter (Q4 is the highest). Meta does not publish a Europe figure on this slide. Splitting this amount among kinds of data is an open methodological problem: shown only as 'all data, one platform'."
+    },
+    {
+      "id": "market_price.record_military_2023",
+      "measure": "market_price",
+      "applies_to": "one identifiable record of one US service member bought from a data broker (name, address, email, often phone; some orders add gender, age, income, political affiliation, religion, health checkboxes)",
+      "kinds": [],
+      "unit": "USD per record",
+      "region": "US",
+      "value": {
+        "min": 0.12,
+        "mid": 0.22,
+        "max": 0.32
+      },
+      "sources": [
+        "duke_brokers_2023"
+      ],
+      "reliability": "medium",
+      "status": "sourced",
+      "method": "Prices actually paid by the researchers for orders of about 5,000 to 15,000 records (0.12 to 0.32 USD per record), as reported in the study. Mid is the arithmetic midpoint, not a reported figure. Lowest quote 0.05 (email only); advertised bulk prices as low as 0.01. One country, one population, one year; not valid for the EU or for ordinary consumers without a second source."
+    },
+    {
+      "id": "asking_price.survey_median_us_2019",
+      "measure": "asking_price",
+      "applies_to": "allowing access to personal data in general (question Q1 of the survey)",
+      "kinds": [],
+      "unit": "USD, taken as a one-off amount (indicative; the source does not state the period)",
+      "region": "US",
+      "value": {
+        "min": 10,
+        "mid": 80,
+        "max": 500
+      },
+      "sources": [
+        "winegar_sunstein_2019"
+      ],
+      "reliability": "low",
+      "status": "sourced",
+      "method": "Median amount asked to allow access (Table 2, answers capped at 25,000 USD); min and max are the 25th and 75th percentiles, not extremes. Survey of 2,416 Americans. The same people would pay a median of 5 USD per month to keep the data private: the authors call the gap a superendowment effect and say neither figure is a reliable guide to welfare. Means are dominated by extreme answers and are not used. Project decision of 11 Dec 2026: the amounts are treated as indicative one-off figures because the period is not stated."
+    },
+    {
+      "id": "market_price.addon_age_or_birthdate_2023",
+      "measure": "market_price",
+      "applies_to": "adding age or birth date to an existing identifiable record, as quoted by one broker (Broker 7)",
+      "kinds": [
+        "age_or_birthdate"
+      ],
+      "unit": "USD per record",
+      "region": "US",
+      "value": {
+        "min": 0.005,
+        "mid": 0.005,
+        "max": 0.005
+      },
+      "sources": [
+        "duke_brokers_2023"
+      ],
+      "reliability": "low",
+      "status": "sourced",
+      "method": "Quoted add-on of 5 USD per thousand records. One broker, one quote, not a purchase; shows only that an extra variable is priced in fractions of a cent on top of a record."
+    },
+    {
+      "id": "market_price.addon_sex_or_gender_2023",
+      "measure": "market_price",
+      "applies_to": "adding gender to an existing identifiable record, as quoted by one broker (Broker 7)",
+      "kinds": [
+        "sex_or_gender"
+      ],
+      "unit": "USD per record",
+      "region": "US",
+      "value": {
+        "min": 0.005,
+        "mid": 0.005,
+        "max": 0.005
+      },
+      "sources": [
+        "duke_brokers_2023"
+      ],
+      "reliability": "low",
+      "status": "sourced",
+      "method": "Quoted add-on of 5 USD per thousand records. One broker, one quote, not a purchase; shows only that an extra variable is priced in fractions of a cent on top of a record."
+    },
+    {
+      "id": "asking_price.cnil_fr_2025",
+      "measure": "asking_price",
+      "applies_to": "selling access to personal data, per subscribed service",
+      "kinds": [],
+      "unit": "EUR per month",
+      "region": "FR",
+      "value": {
+        "min": 10,
+        "mid": null,
+        "max": 30
+      },
+      "sources": [
+        "cnil_2025"
+      ],
+      "reliability": "medium",
+      "status": "sourced",
+      "method": "CNIL online survey (Dec 2024, 2,082 French residents, representative). Most common valuation band 10 to 30 EUR per month (28% of respondents); 35% would not sell at any price. CNIL's own reading of the supply and demand curves is about 40 EUR per month per service, which it says is probably an upper bound. France only, stated (not real) choices. Mid left empty: no median is reported on the page."
+    },
+    {
+      "id": "asking_price.prince_location_2020",
+      "measure": "asking_price",
+      "applies_to": "sharing location data with an app or service",
+      "kinds": [
+        "location"
+      ],
+      "unit": "USD per month (PPP)",
+      "region": "six countries (average)",
+      "value": {
+        "min": 0.99,
+        "mid": 1.82,
+        "max": 3.05
+      },
+      "sources": [
+        "prince_2020"
+      ],
+      "reliability": "low",
+      "status": "sourced",
+      "method": "Average payment demanded to let a platform share location data (Table 3): 1.82 USD per month across six countries, from 0.99 (Argentina) to 3.05 (Germany). Stated-choice survey, not real payments; the authors stress it is among the lowest values of all data types."
+    },
+    {
+      "id": "asking_price.noyb_privacy_2025",
+      "measure": "asking_price",
+      "applies_to": "reasonable monthly price of an ad-free, untracked subscription to a media service",
+      "kinds": [],
+      "unit": "EUR per month",
+      "region": "AT",
+      "value": {
+        "min": 0,
+        "mid": 2.35,
+        "max": null
+      },
+      "sources": [
+        "noyb_consent_or_pay_2025"
+      ],
+      "reliability": "low",
+      "status": "sourced",
+      "method": "Average of what participants called an appropriate monthly subscription price (Austria, n=510, online experiment). The report states 2.35 EUR in the summary and 2.53 EUR in the results chapter: the lower is used. Min 0 because more than 60% called any price inappropriate. No real payment or tracking was involved, so it probably overstates willingness to pay; it measures a subscription price, not the value of the data."
+    },
+    {
+      "id": "collector_value.platform_arpp_last4q_2026",
+      "measure": "collector_value",
+      "applies_to": "all data one platform family holds about one person, advertising revenue, last four quarters to Q2 2026",
+      "kinds": [],
+      "unit": "USD per person per year",
+      "region": "World",
+      "value": {
+        "min": null,
+        "mid": 63.54,
+        "max": null
+      },
+      "sources": [
+        "meta_q4_2025"
+      ],
+      "status": "sourced",
+      "method": "Sum of Meta's Family ARPP for Q3 2025 (14.46), Q4 2025 (16.56), Q1 2026 (15.66) and Q2 2026 (16.86): our addition, not a figure Meta reports. Worldwide; Europe-specific figure not published on the slide.",
+      "reliability": "low"
+    },
+    {
+      "id": "collector_value.revenue_per_record_oecd_2013",
+      "measure": "collector_value",
+      "applies_to": "all data one company holds about one person or record (Facebook advertising revenue per user, Experian revenue per record), 2011",
+      "kinds": [],
+      "unit": "USD per record per year",
+      "region": "US",
+      "value": {
+        "min": 4,
+        "mid": 5.5,
+        "max": 7
+      },
+      "sources": [
+        "oecd_2013"
+      ],
+      "status": "sourced",
+      "reliability": "low",
+      "method": "OECD: both companies had annual revenue per record or user of roughly 4 to 7 USD (Experian 6.42 USD in 2011). Mid is the arithmetic midpoint, not reported. 2011 data: shows only that the order of magnitude was stable across two very different companies."
+    },
+    {
+      "id": "market_price.oecd_address_2013",
+      "measure": "market_price",
+      "applies_to": "a street address, as offered by US online data warehouses",
+      "kinds": [
+        "address"
+      ],
+      "unit": "USD per record",
+      "region": "US",
+      "value": {
+        "min": 0.5,
+        "mid": 0.5,
+        "max": 0.5
+      },
+      "sources": [
+        "oecd_2013"
+      ],
+      "status": "sourced",
+      "method": "Price listed in the OECD paper (Figure 7), compiled from US data warehouses; single quoted price, 2012. Retail lookup prices for one person, much higher than bulk list prices (see the Duke study, fractions of a cent per variable): do not compare directly.",
+      "reliability": "low"
+    },
+    {
+      "id": "market_price.oecd_birthdate_2013",
+      "measure": "market_price",
+      "applies_to": "a date of birth, as offered by US online data warehouses",
+      "kinds": [
+        "age_or_birthdate"
+      ],
+      "unit": "USD per record",
+      "region": "US",
+      "value": {
+        "min": 2,
+        "mid": 2,
+        "max": 2
+      },
+      "sources": [
+        "oecd_2013"
+      ],
+      "status": "sourced",
+      "method": "Price listed in the OECD paper (Figure 7), compiled from US data warehouses; single quoted price, 2012. Retail lookup prices for one person, much higher than bulk list prices (see the Duke study, fractions of a cent per variable): do not compare directly.",
+      "reliability": "low"
+    },
+    {
+      "id": "market_price.oecd_id_number_2013",
+      "measure": "market_price",
+      "applies_to": "a government ID number (US social security number), as offered by US online data warehouses",
+      "kinds": [
+        "identifiers"
+      ],
+      "unit": "USD per record",
+      "region": "US",
+      "value": {
+        "min": 8,
+        "mid": 8,
+        "max": 8
+      },
+      "sources": [
+        "oecd_2013"
+      ],
+      "status": "sourced",
+      "method": "Price listed in the OECD paper (Figure 7), compiled from US data warehouses; single quoted price, 2012. Retail lookup prices for one person, much higher than bulk list prices (see the Duke study, fractions of a cent per variable): do not compare directly.",
+      "reliability": "low"
+    },
+    {
+      "id": "market_price.oecd_drivers_licence_2013",
+      "measure": "market_price",
+      "applies_to": "a driver's licence number, as offered by US online data warehouses",
+      "kinds": [
+        "identifiers"
+      ],
+      "unit": "USD per record",
+      "region": "US",
+      "value": {
+        "min": 3,
+        "mid": 3,
+        "max": 3
+      },
+      "sources": [
+        "oecd_2013"
+      ],
+      "status": "sourced",
+      "method": "Price listed in the OECD paper (Figure 7), compiled from US data warehouses; single quoted price, 2012. Retail lookup prices for one person, much higher than bulk list prices (see the Duke study, fractions of a cent per variable): do not compare directly.",
+      "reliability": "low"
+    },
+    {
+      "id": "collector_value.eu_resale_beuc_2026",
+      "measure": "collector_value",
+      "applies_to": "resale of one European resident's personal data in the secondary data market (all data)",
+      "kinds": [],
+      "unit": "EUR per person per year",
+      "region": "EU",
+      "value": {
+        "min": null,
+        "mid": 107.57,
+        "max": null
+      },
+      "sources": [
+        "beuc_2026"
+      ],
+      "status": "sourced",
+      "method": "Modelled estimate: EU secondary data market (26.7 to 40.5 bn EUR a year, from an industry market-size figure) divided by the population aged 15+, then averaged with a mock-profile price from the literature. Commissioned by a consumer organisation; not observed transactions; partly built on the CNIL figure. Treat as an upper reference, not as a price.",
+      "reliability": "low"
+    },
+    {
+      "id": "asking_price.survey_demographics_us_2019",
+      "measure": "asking_price",
+      "applies_to": "allowing access to demographic data (question Q2)",
+      "kinds": [
+        "age_or_birthdate",
+        "sex_or_gender",
+        "origin"
+      ],
+      "unit": "USD, taken as a one-off amount (indicative; the source does not state the period)",
+      "region": "US",
+      "value": {
+        "min": 10,
+        "mid": 77.5,
+        "max": 500
+      },
+      "sources": [
+        "winegar_sunstein_2019"
+      ],
+      "reliability": "low",
+      "status": "sourced",
+      "method": "Median amount asked to allow access when the data is described as such (Table 2, capped at 25,000 USD); min and max are the 25th and 75th percentiles. People asked far more for health data than for demographic data. Same survey and limits as the general figure. Project decision of 11 Dec 2026: the amounts are treated as indicative one-off figures because the period is not stated."
+    },
+    {
+      "id": "asking_price.survey_identity_us_2019",
+      "measure": "asking_price",
+      "applies_to": "allowing access to identity data (question Q3)",
+      "kinds": [
+        "name",
+        "identifiers"
+      ],
+      "unit": "USD, taken as a one-off amount (indicative; the source does not state the period)",
+      "region": "US",
+      "value": {
+        "min": 10,
+        "mid": 50,
+        "max": 225
+      },
+      "sources": [
+        "winegar_sunstein_2019"
+      ],
+      "reliability": "low",
+      "status": "sourced",
+      "method": "Median amount asked to allow access when the data is described as such (Table 2, capped at 25,000 USD); min and max are the 25th and 75th percentiles. People asked far more for health data than for demographic data. Same survey and limits as the general figure. Project decision of 11 Dec 2026: the amounts are treated as indicative one-off figures because the period is not stated."
+    },
+    {
+      "id": "asking_price.survey_health_us_2019",
+      "measure": "asking_price",
+      "applies_to": "allowing access to health data (question Q4)",
+      "kinds": [
+        "special_categories"
+      ],
+      "unit": "USD, taken as a one-off amount (indicative; the source does not state the period)",
+      "region": "US",
+      "value": {
+        "min": 29,
+        "mid": 100,
+        "max": 500
+      },
+      "sources": [
+        "winegar_sunstein_2019"
+      ],
+      "reliability": "low",
+      "status": "sourced",
+      "method": "Median amount asked to allow access when the data is described as such (Table 2, capped at 25,000 USD); min and max are the 25th and 75th percentiles. People asked far more for health data than for demographic data. Same survey and limits as the general figure. Project decision of 11 Dec 2026: the amounts are treated as indicative one-off figures because the period is not stated."
+    },
+    {
+      "id": "asking_price.prince_location_de_2020",
+      "measure": "asking_price",
+      "applies_to": "letting a platform share location data",
+      "kinds": [
+        "location"
+      ],
+      "unit": "USD per month (PPP)",
+      "region": "DE",
+      "value": {
+        "min": 3.05,
+        "mid": 3.05,
+        "max": 3.05
+      },
+      "sources": [
+        "prince_2020"
+      ],
+      "reliability": "low",
+      "status": "sourced",
+      "method": "German average from Table 3 of the study: payment a platform would have to make per month to share this data with third parties. Stated-choice survey, PPP dollars; Germans' high value is largely driven by financial data."
+    },
+    {
+      "id": "asking_price.prince_bank_balance_de_2020",
+      "measure": "asking_price",
+      "applies_to": "letting a bank share the bank balance with third parties (financial data)",
+      "kinds": [],
+      "unit": "USD per month (PPP)",
+      "region": "DE",
+      "value": {
+        "min": 15.43,
+        "mid": 15.43,
+        "max": 15.43
+      },
+      "sources": [
+        "prince_2020"
+      ],
+      "reliability": "low",
+      "status": "sourced",
+      "method": "German average from Table 3 of the study: payment a platform would have to make per month to share this data with third parties. Stated-choice survey, PPP dollars; Germans' high value is largely driven by financial data."
+    }
+  ],
+  "missing": [
+    "Value split by kind of data for the collector (platform values are 'all data'); per-kind market prices exist only for the US (OECD, Duke)",
+    "Acquisti, John & Loewenstein 2013 numbers: the CMU PDF path returned 404",
+    "Dark web price indices describe criminal markets, not legitimate collectors: use only as a separate, labelled context",
+    "Accepted limits (project decision, 11 Dec 2026): Meta is used worldwide, not Europe; no public independent per-record price for Europe exists, European values are the modelled BEUC figure and the CNIL survey"
+  ]
+}

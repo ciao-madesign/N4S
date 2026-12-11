@@ -18,3 +18,10 @@ sudo scripts/bridge/setup-bridge.sh up --wan eth0 --lan eth1 --ip 192.168.1.2/24
 sudo scripts/bridge/setup-bridge.sh up --wan eth0 --lan eth1 --ip 192.168.1.2/24
 sudo scripts/watchdog/n4s-watchdog.sh --wan eth0 --lan eth1
 ```
+
+## Ledger (step 2)
+
+See `docs/step2-ledger-plan.md`. Quick try:
+
+    python3 -I box/ledger/ledger.py ingest --db /tmp/n4s.db --events events.jsonl
+    python3 -I box/ledger/ledger.py report --db /tmp/n4s.db

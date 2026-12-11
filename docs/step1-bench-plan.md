@@ -17,7 +17,7 @@ Decisions this step must confirm (from the Klin proposal P46): full mode (two-po
 
 ## Hardware for the bench
 
-- One candidate board with two network ports (NanoPi R3S, R4S or Orange Pi R1 Plus LTS; see the proposal). Start with the cheapest that has two ports.
+- One candidate board with two network ports: the first choice is the NanoPi R3S 1 GB (see `docs/hardware.md` for kit and budget).
 - A modem or router, a second computer on the home side, a third on the "internet" side for `iperf3`. A laptop and a USB network adapter are enough for a first test.
 - One A/B switch (the proposal suggests 15 to 25 EUR), to be tested last.
 - Note the exact board, system image and kernel in the first results file.
