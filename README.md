@@ -40,7 +40,7 @@ N4S Box pins a version of these shared parts. A change goes to Klin first, then 
 | Code | `klin/extensions/n4s` | here |
 
 ## Steps (from the proposal)
-0. Shared parts ready in Klin (value table, ledger format). *Status 11 Dec 2026:* value table has 18 values, 16 sourced (Duke, CNIL, OECD, Meta, BEUC, ECB rate, Winegar and Sunstein); no European per-record price in public sources; ledger format not started. See [`klin/extensions/n4s`](https://github.com/ciao-madesign/klin/tree/claude/inspiring-mccarthy-prcv1e/extensions/n4s).
+0. Shared parts ready in Klin (value table, ledger format). *Status 11 Dec 2026:* value table has 18 values, 17 sourced (Duke, CNIL, OECD, Meta, BEUC, ECB rate, Winegar and Sunstein, noyb); no European per-record price in public sources; ledger format not started. See [`klin/extensions/n4s`](https://github.com/ciao-madesign/klin/tree/claude/inspiring-mccarthy-prcv1e/extensions/n4s).
 1. Bench prototype: bridge, fail-open watchdog, measured speed, A/B switch.
 2. Ledger, record only, and dashboard.
 3. Recipient cards and taking back.
