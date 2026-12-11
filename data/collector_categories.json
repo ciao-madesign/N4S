@@ -1,0 +1,25 @@
+{
+  "note": "Seed list, status: assumption. Maps a host suffix to a company and a category. Kinds are DEDUCED from the category, not observed. To be replaced by a licensed list (open point of the proposal).",
+  "categories": {
+    "advertising": ["identifiers", "linked_profiles", "preferences_interests"],
+    "analytics": ["identifiers", "preferences_interests"],
+    "maps_location": ["location", "identifiers"],
+    "social": ["identifiers", "linked_profiles", "preferences_interests"],
+    "essential": [],
+    "unclassified": []
+  },
+  "hosts": {
+    "doubleclick.net": ["Google", "advertising"],
+    "google-analytics.com": ["Google", "analytics"],
+    "googleapis.com": ["Google", "unclassified"],
+    "facebook.com": ["Meta", "social"],
+    "facebook.net": ["Meta", "advertising"],
+    "instagram.com": ["Meta", "social"],
+    "tiktokv.com": ["TikTok", "social"],
+    "scorecardresearch.com": ["Comscore", "analytics"],
+    "amazon-adsystem.com": ["Amazon", "advertising"],
+    "maps.google.com": ["Google", "maps_location"],
+    "debian.org": ["Debian", "essential"],
+    "ntp.org": ["NTP Pool", "essential"]
+  }
+}
