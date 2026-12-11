@@ -18,12 +18,12 @@ N4S Box is a **spin-off of [Klin](https://github.com/ciao-madesign/klin)** and f
 
 | What | Where |
 |---|---|
-| N4S Box proposal (P46): decisions, protection mode, bypass, security, hardware, steps | [`klin/docs/proposals/n4s-box.md`](https://github.com/ciao-madesign/klin/blob/claude/n4s-box/docs/proposals/n4s-box.md) |
-| N4S browser extension proposal (P45) | [`klin/docs/proposals/n4s.md`](https://github.com/ciao-madesign/klin/blob/claude/n4s-box/docs/proposals/n4s.md) |
-| N4S browser extension (code, not started) | [`klin/extensions/n4s`](https://github.com/ciao-madesign/klin/tree/claude/n4s-box/extensions/n4s) |
+| N4S Box proposal (P46): decisions, protection mode, bypass, security, hardware, steps | [`klin/docs/proposals/n4s-box.md`](https://github.com/ciao-madesign/klin/blob/claude/inspiring-mccarthy-prcv1e/docs/proposals/n4s-box.md) |
+| N4S browser extension proposal (P45) | [`klin/docs/proposals/n4s.md`](https://github.com/ciao-madesign/klin/blob/claude/inspiring-mccarthy-prcv1e/docs/proposals/n4s.md) |
+| N4S browser extension (code, not started) | [`klin/extensions/n4s`](https://github.com/ciao-madesign/klin/tree/claude/inspiring-mccarthy-prcv1e/extensions/n4s) |
 | Klin principles and charter | [`klin/docs/PRINCIPLES.md`](https://github.com/ciao-madesign/klin/blob/claude/inspiring-mccarthy-prcv1e/docs/PRINCIPLES.md), [`klin/docs/CHARTER.md`](https://github.com/ciao-madesign/klin/blob/claude/inspiring-mccarthy-prcv1e/docs/CHARTER.md) |
 
-The links to the proposals point to the Klin branch `claude/n4s-box` until it is merged; then they move to Klin's default branch (`claude/inspiring-mccarthy-prcv1e`, or `main` if it is renamed).
+Klin's default branch is `claude/inspiring-mccarthy-prcv1e`; if it is renamed to `main`, GitHub redirects these links.
 
 ### Shared with N4S (Klin is the source)
 - **Ledger format:** the same records as the N4S extension, so browser and Box merge into one ledger for the house.
